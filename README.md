@@ -1,48 +1,28 @@
-# UniCommandLog — Giám Sát & Nhật Ký Lệnh
+# UniCommandLog — Nhật Ký Lệnh & Bộ Lọc Bảo Mật Tab-Complete
 
 ![Paper](https://img.shields.io/badge/Paper-26.2%2B-blue)
 ![Java](https://img.shields.io/badge/Java-25-orange)
 ![Version](https://img.shields.io/badge/Version-26.3.0-green)
 ![Server](https://img.shields.io/badge/Server-Th%C3%A1nh%20Linh%20Ti%C3%AAn%20V%E1%BB%B1c-gold)
 
-Ghi nhật ký lệnh người chơi & chế độ Command Spy thời gian thực cho Admin/Staff chống gian lận và kiểm soát vận hành.
+Hệ thống ghi nhật ký lệnh chống gian lận, Command Spy thời gian thực (bỏ qua lệnh mật khẩu) và bộ lọc ẩn 48 lệnh quản trị khỏi Tab-Complete.
 
 ## ✨ Tính Năng Nổi Bật
 
-- Tự động bật Spy cho Staff khi đăng nhập (`auto-enable-spy: true`).
-- Phân quyền xem log, bỏ qua giám sát và lọc lệnh nhạy cảm.
+- Tự động bỏ qua `/login`, `/register`, `/changepassword` để bảo vệ riêng tư người chơi.
+- Ẩn `plugin:cmd` và 48 lệnh nội bộ khỏi Tab-Complete, cảnh báo tức thì khi có người thử lệnh nhạy cảm.
 
 ## 📖 Tài Liệu Wiki (UniCommandLog)
 
 | Tài liệu | Nội dung |
 | :--- | :--- |
-| 👉 [**Trang chủ Wiki (Home)**](wiki/Home.md) | Tổng quan tính năng & kiến trúc |
-| 👉 [**Lệnh & Quyền hạn**](wiki/Commands-and-Permissions.md) | Danh sách lệnh, aliases và permission nodes |
-| 👉 [**Cấu hình (Configuration)**](wiki/Configuration.md) | Tệp `.yml`, thiết lập và khuyến nghị tối ưu |
+| 👉 [**Trang chủ Wiki (Home)**](wiki/Home.md) | Tổng quan tính năng & thông tin nhanh |
+| 👉 [**Cẩm nang Chi tiết (Gameplay)**](wiki/Gameplay-Guide.md) | Toàn bộ bảng số liệu, vật phẩm, công thức & tỉ lệ thực tế |
+| 👉 [**Lệnh & Quyền hạn**](wiki/Commands-and-Permissions.md) | Danh sách lệnh, aliases, subcommands và permission nodes |
+| 👉 [**Cấu hình (Configuration)**](wiki/Configuration.md) | Tệp `.yml` và thiết lập đang chạy trên server |
 | 👉 [**Placeholders & Hooks**](wiki/Placeholders-and-Hooks.md) | Biến PlaceholderAPI và tích hợp liên plugin |
 
-## 🌐 Mạng Lưới Wiki Hệ Sinh Thái Thánh Linh Tiên Vực
-
-Xem đầy đủ toàn bộ **49 plugin** (gồm cả 30 plugin bên thứ 3) tại **[📚 Cổng Wiki Tổng Hợp](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)**.
-
-| Plugin / Repository | Phiên bản | Tài liệu Wiki | Trạng thái |
-| :--- | :---: | :---: | :---: |
-| [UniBroadcast](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniBroadcast/Home.md) | `26.3.0` | [📖 Wiki](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniBroadcast/Home.md) | 📦 Trong Core Wiki |
-| [WernKg/UniCommandLog](https://github.com/WernKg/UniCommandLog) | `26.3.0` | [📖 Wiki](https://github.com/WernKg/UniCommandLog/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [UniEconomys](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniEconomys/Home.md) | `1.0.0` | [📖 Wiki](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniEconomys/Home.md) | 📦 Trong Core Wiki |
-| [UniFish](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniFish/Home.md) | `26.3.0` | [📖 Wiki](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniFish/Home.md) | 📦 Trong Core Wiki |
-| [UniGPS](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniGPS/Home.md) | `26.3.0` | [📖 Wiki](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniGPS/Home.md) | 📦 Trong Core Wiki |
-| [UniRegen](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniRegen/Home.md) | `1.0.0` | [📖 Wiki](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniRegen/Home.md) | 📦 Trong Core Wiki |
-| [UniTuTien-AFKZone](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-AFKZone/Home.md) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-AFKZone/Home.md) | 📦 Trong Core Wiki |
-| [UniTuTien-AbodeSect](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-AbodeSect/Home.md) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-AbodeSect/Home.md) | 📦 Trong Core Wiki |
-| [UniTuTien-Augments](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-Augments/Home.md) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-Augments/Home.md) | 📦 Trong Core Wiki |
-| [WernKg/UniCodex](https://github.com/WernKg/UniCodex) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/UniCodex/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [WernKg/Uni-TuTienCore](https://github.com/WernKg/Uni-TuTienCore) | `1.0.0` | [📖 Wiki](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [WernKg/UniGacha](https://github.com/WernKg/UniGacha) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/UniGacha/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [WernKg/UniItemEvolution](https://github.com/WernKg/UniItemEvolution) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/UniItemEvolution/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [WernKg/UniMysteryBox](https://github.com/WernKg/UniMysteryBox) | `1.0.0` | [📖 Wiki](https://github.com/WernKg/UniMysteryBox/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [WernKg/UniAdventurers-Path](https://github.com/WernKg/UniAdventurers-Path) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/UniAdventurers-Path/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [WernKg/UniSpirits](https://github.com/WernKg/UniSpirits) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/UniSpirits/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [WernKg/UniStore](https://github.com/WernKg/UniStore) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/UniStore/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [WernKg/UniAdventurerTags](https://github.com/WernKg/UniAdventurerTags) | `1.0.0` | [📖 Wiki](https://github.com/WernKg/UniAdventurerTags/blob/main/wiki/Home.md) | ✅ Repo riêng |
-| [WernKg/UniWelfare](https://github.com/WernKg/UniWelfare) | `1.0.0-TUTIEN` | [📖 Wiki](https://github.com/WernKg/UniWelfare/blob/main/wiki/Home.md) | ✅ Repo riêng |
+## 🔗 Hệ Sinh Thái Liên Kết
+- **GitHub Repository:** [WernKg/UniCommandLog](https://github.com/WernKg/UniCommandLog)
+- **Lõi Tu Tiên Trung Tâm:** [WernKg/Uni-TuTienCore](https://github.com/WernKg/Uni-TuTienCore)
+- **Cổng Wiki Tổng Hợp 49 Plugin:** [📚 Plugins-Wiki-Index](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
